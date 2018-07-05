@@ -1,0 +1,2 @@
+# Minesweeper Overview
+This project as it's name suggests is a version of the game Minesweeper I wrote in java and utilizing JavaFX for the GUI interface. I created it as a part of a group project for a Software Development class, and for this project my group had decided to create a Game Suite. Each of us Programmed a game to add to the Suite and Minesweeper was my addition to the Project.
